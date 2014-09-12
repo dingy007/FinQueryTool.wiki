@@ -1,0 +1,8 @@
+Just wanted to document those small issues that troubled me during the development.
+
+- In Yahoo API query, the results were csv but some data fields contained a comma within them, so had to use the below regex to fix it:
+* String[] data = queryResultRow.split(",(?! )");
+
+- Weeks ago, my friend Sanj suggested to use classes as containers for 'stock' and its 'parameters' instead of, I was reluctant but did it
+* now I can see that the code is a lot more cleaner and it is possible to add new variables to the 'parameters' or add new 'parameters' to the 'stock'
+* it is a bit more easier to interpret the data, than if i had used an Array or ArrayList
