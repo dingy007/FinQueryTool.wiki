@@ -1,1 +1,0 @@
-Learnings from this project.
