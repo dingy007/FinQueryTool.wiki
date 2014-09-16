@@ -6,3 +6,10 @@ Just wanted to document those small issues that troubled me during the developme
 - Weeks ago, my friend Sanj suggested to use classes as containers for 'stock' and its 'parameters' instead of, I was reluctant but did it
 * now I can see that the code is a lot more cleaner and it is possible to add new variables to the 'parameters' or add new 'parameters' to the 'stock'
 * it is a bit more easier to interpret the data, than if i had used an Array or ArrayList
+
+- Instead of creating declaring a new Object only to be used to create an object (i.e the object name will not be used again), directly create a 'new' object where it is needed.
+* Eg. instead of doing this:
+$ ParamListInterface ask = new ParamAsk();
+$ applicableQueryParams.add(ask); //'ask' is not used again in this class
+* do this:
+$ applicableQueryParams.add(new ParamAsk()); //saves a lot of unnecessary typing
