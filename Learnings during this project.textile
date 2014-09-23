@@ -17,3 +17,5 @@ applicableQueryParams.add(ask);//'ask' is not used again in this class</code></p
 
 -(09/23)
 # instead of using '==' to compare a set of String values from 2 objects, we should use '.equals' operator.
+# to use regex in Java for replaceAll/Split use escape characters as shown below:
+$ requiredDataList.keySet().toString().replaceAll("\\[|\\]", ""));
