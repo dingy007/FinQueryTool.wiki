@@ -15,3 +15,5 @@ applicableQueryParams.add(ask);//'ask' is not used again in this class</code></p
 - do this:
 <pre><code>applicableQueryParams.add(new ParamAsk());//saves a lot of unnecessary typing</code></pre>
 
+-(09/23)
+# instead of using '==' to compare a set of String values from 2 objects, we should use '.equals' operator.
