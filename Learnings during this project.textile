@@ -22,3 +22,8 @@ applicableQueryParams.add(ask);//'ask' is not used again in this class</code></p
 
 -(09/29)
 # Remove a static values pertaining to a set of classes to a different class. This allows for the developer to update just one class later, in case of any future needs.
+
+-(09/30)
+# When implementing a class from an Interface, Eclipse helps to create 'stub' methods from the Interface, ensure that the parameters/return statements are correctly filled in, especially when there is a large list of classes implementing the interface
+- Eg. The 'ParamListInterface' is implemented by many classes eg. 'ParamBid', 'ParamAsk' etc, when the methods were implemented automatically, they weren't properly checked before proceeding to implement them.
+- Using Unit Tests should have caught this issue.
