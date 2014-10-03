@@ -27,3 +27,7 @@ applicableQueryParams.add(ask);//'ask' is not used again in this class</code></p
 # When implementing a class from an Interface, Eclipse helps to create 'stub' methods from the Interface, ensure that the parameters/return statements are correctly filled in, especially when there is a large list of classes implementing the interface
 - Eg. The 'ParamListInterface' is implemented by many classes eg. 'ParamBid', 'ParamAsk' etc, when the methods were implemented automatically, they weren't properly checked before proceeding to implement them.
 - Using Unit Tests should have caught this issue.
+
+-(10/03)
+# Use the 'GIT STASH' command to store local changes
+# Use a development branch instead of using the master branch for development
