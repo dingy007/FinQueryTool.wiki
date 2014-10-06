@@ -4,6 +4,7 @@
 4. Ability to query for 'Analyst Option' and 'Key Statistics'
 
 2.0dev
+
 1. Factory Pattern application for the 'type of query' Enum
 2. Add a build script
 3. Create unit tests
