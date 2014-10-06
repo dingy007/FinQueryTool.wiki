@@ -7,3 +7,4 @@
 1. Factory Pattern application for the 'type of query' Enum
 2. Add a build script
 3. Create unit tests
+4. All interfaces should have a 'methods()' function which will display the applicable methods for that class
