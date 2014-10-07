@@ -37,3 +37,4 @@ applicableQueryParams.add(ask);//'ask' is not used again in this class</code></p
 - MANIFEST.MF file is correctly pointing to the Main class, directory/package should be mentioned in '.'(dot) notation. Eg: <pre><code>'Main-Class':'main.java.FinancialQueryTool'</code></pre> (specified in the build.gradle file)
 - the arguments to the Main class can be passed as arguments to the JAR execution command as below:
 <pre><code>java -jar build\FinancialQueryToolBuild\FinancialQueryTool-1.0.jar %1</code></pre>
+# Adding gradle build feature to the project, information will be provided in another WikiPage.
