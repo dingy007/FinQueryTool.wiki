@@ -31,3 +31,9 @@ applicableQueryParams.add(ask);//'ask' is not used again in this class</code></p
 -(10/03)
 # Use the 'GIT STASH' command to store local changes
 # Use a development branch instead of using the master branch for development
+
+-(10/07)
+# A JAR file can be executed if the following conditions are met:
+- MANIFEST.MF file is correctly pointing to the Main class, directory/package should be mentioned in '.'(dot) notation. Eg: <pre><code>'Main-Class':'main.java.FinancialQueryTool'</code></pre> (specified in the build.gradle file)
+- the arguments to the Main class can be passed as arguments to the JAR execution command as below:
+<pre><code>java -jar build\FinancialQueryToolBuild\FinancialQueryTool-1.0.jar %1</code></pre>
