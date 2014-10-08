@@ -1,0 +1,35 @@
+Gradle can be used to compile a Java project with multiple dependencies through the command line and also allows for Unit Tests to be run automatically. Similar tools are ANT and MAVEN (IVY)
+
+***
+
+Installing gradle
+1. Download the 'gradle-x.x-bin.zip'
+2. Extract the zip file to a permanent location on the Hard Disk -> 'extract_path'
+3. Add the "'extract_path'/bin" directory to the system's PATH vairable
+4. Notes about installation:
+*  'gradle.bat' is for use in Windows
+* 'gradle' is the Unix/Linux version of Gradle script
+
+***
+
+Gradle Tasks:
+1. $ gradle -v
+- Shows the Current gradle version, JVM version, Ant version, Groovy version and OS
+2. $ gradle tasks
+* Shows the list of available tasks (default + user defined)
+* User defined tasks are under: 'Other tasks'
+***
+Using Gradle to Build Project:
+1. Gradle has a one-to-one relation to a file 'gradle.build' which can contain most if not all of the User defined functions for building the project, including repositories to get the dependencies for compiling and running Unit Tests.
+Components of 'build.gradle' file:
+1. Plugins list:
+<pre><code>apply plugin: 'java'
+apply plugin: 'eclipse'</code></pre>
+*Define the plugins for the project development, in this case, 'java' and 'eclipse'
+2. Setting the 'Versions':
+<pre><code>version = '1.0'
+sourceCompatibility = 1.7
+targetCompatibility = 1.7</code></pre>
+Links:
+1. http://www.gradle.org/docs/current/userguide/java_plugin.html#sec:java_plugin_and_dependency_management
+2. http://stackoverflow.com/questions/9590289/confused-about-dependencies-in-local-respositorygradle
