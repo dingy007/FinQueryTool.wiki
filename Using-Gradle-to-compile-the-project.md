@@ -3,16 +3,10 @@ Gradle can be used to compile a Java project with multiple dependencies through 
 Installing gradle:
 # Download the 'gradle-x.x-bin.zip'
 # Extract the zip file to a permanent location on the Hard Disk -> 'extract_path'
-
-# Add the 
-
-
-
-
-
-
-
-
+# Add the "'extract_path'/bin" directory to the system's PATH vairable
+# Notes about installation:
+- 'gradle.bat' is for use in Windows
+- 'gradle' is the Unix/Linux version of Gradle script
 
 Links:
 http://www.gradle.org/docs/current/userguide/java_plugin.html#sec:java_plugin_and_dependency_management
