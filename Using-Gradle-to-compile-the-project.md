@@ -1,5 +1,11 @@
 Gradle can be used to compile a Java project with multiple dependencies through the command line and also allows for Unit Tests to be run automatically. Similar tools are ANT and MAVEN (IVY)
 
+Installing gradle:
+# Download the 'gradle-x.x-bin.zip'
+# Extract the zip file to a permanent location on the Hard Disk -> 'extract_path'
+
+# Add the 
+
 
 
 
