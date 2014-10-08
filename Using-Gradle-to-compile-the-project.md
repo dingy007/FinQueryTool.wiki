@@ -10,3 +10,4 @@ Gradle can be used to compile a Java project with multiple dependencies through 
 
 Links:
 http://www.gradle.org/docs/current/userguide/java_plugin.html#sec:java_plugin_and_dependency_management
+http://stackoverflow.com/questions/9590289/confused-about-dependencies-in-local-respositorygradle
