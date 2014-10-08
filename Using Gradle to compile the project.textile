@@ -1,4 +1,4 @@
-Gradle can be used to compile a Java project with multiple dependencies through the command line and also allows for Unit Tests to be run automatically. Similar tools are ANT and MAVEN (IVY)
+Gradle can be used to compile a Java project with multiple dependencies through the command line and also allows for Unit Tests to be run automatically. Similar tools are ANT and MAVEN (IVY). The syntax for Gradle is quite similar to Java (Gradle is based on Groovy, which is quite similar to Java)
 
 ***
 
@@ -25,11 +25,27 @@ Components of 'build.gradle' file:
 1. Plugins list:
 <pre><code>apply plugin: 'java'
 apply plugin: 'eclipse'</code></pre>
-*Define the plugins for the project development, in this case, 'java' and 'eclipse'
+* Define the plugins for the project development, in this case, 'java' and 'eclipse'
 2. Setting the 'Versions':
 <pre><code>version = '1.0'
 sourceCompatibility = 1.7
 targetCompatibility = 1.7</code></pre>
+* 'version' is the project's package version
+* 'sourceCompatibility' is the Java JRE version that can be used to compile the project, if it doesnt match, Gradle will throw an error
+* 'targetCompatibility' is the minimum requirement to execute the final Program
+3. Declaring any variables/modifying the Gradle's variables
+4. Declaring file paths (Link 3)
+5. Custom Tasks
+6. Repositories
+7. Dependencies
+8. Other Methods
+* println
+* for loop
+
+
 Links:
 1. http://www.gradle.org/docs/current/userguide/java_plugin.html#sec:java_plugin_and_dependency_management
 2. http://stackoverflow.com/questions/9590289/confused-about-dependencies-in-local-respositorygradle
+3. http://www.gradle.org/docs/current/userguide/working_with_files.html
+4. http://www.gradle.org/docs/current/javadoc/org/gradle/api/Project.html
+5. http://www.mkyong.com/gradle/gradle-create-a-jar-file-with-dependencies/
