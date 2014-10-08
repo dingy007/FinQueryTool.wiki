@@ -1,3 +1,22 @@
 JAVAFX download location:
 * It is bundled with JDK 7u6 and newer versions of the Java JDK.
-* Else, Download from : http://www.oracle.com/technetwork/java/javase/downloads/index.html
+* SceneBuilder can be downloaded from: http://www.oracle.com/technetwork/java/javase/downloads/index.html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+LINKS:
+1. http://docs.oracle.com/javafx/2/overview/jfxpub-overview.htm
+2. 
