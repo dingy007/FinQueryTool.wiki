@@ -1,1 +1,12 @@
 Gradle can be used to compile a Java project with multiple dependencies through the command line and also allows for Unit Tests to be run automatically. Similar tools are ANT and MAVEN (IVY)
+
+
+
+
+
+
+
+
+
+Links:
+http://www.gradle.org/docs/current/userguide/java_plugin.html#sec:java_plugin_and_dependency_management
