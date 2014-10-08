@@ -1,0 +1,3 @@
+JAVAFX download location:
+* It is bundled with JDK 7u6 and newer versions of the Java JDK.
+* Else, Download from : http://www.oracle.com/technetwork/java/javase/downloads/index.html
