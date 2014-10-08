@@ -19,4 +19,5 @@ JAVAFX download location:
 
 LINKS:
 1. http://docs.oracle.com/javafx/2/overview/jfxpub-overview.htm
-2. 
+2. http://docs.oracle.com/javafx/2/architecture/jfxpub-architecture.htm#
+3. http://docs.oracle.com/javafx/2/
