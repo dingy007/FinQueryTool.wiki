@@ -16,3 +16,8 @@ LINKS:
 2. http://docs.oracle.com/javafx/2/architecture/jfxpub-architecture.htm#
 3. http://docs.oracle.com/javafx/2/
 4. http://docs.oracle.com/javafx/scenebuilder/1/use_java_ides/sb-with-eclipse.htm#BABBFEBD
+
+SCREENBUILDER LINKS:
+Tutorials:
+1. http://docs.oracle.com/javafx/scenebuilder/1/user_guide/jsbpub-user_guide.htm
+2. http://docs.oracle.com/javafx/scenebuilder/1/get_started/jsbpub-get_started.htm
