@@ -11,13 +11,8 @@ JAVAFX download location:
 
 
 
-
-
-
-
-
-
 LINKS:
 1. http://docs.oracle.com/javafx/2/overview/jfxpub-overview.htm
 2. http://docs.oracle.com/javafx/2/architecture/jfxpub-architecture.htm#
 3. http://docs.oracle.com/javafx/2/
+4. http://docs.oracle.com/javafx/scenebuilder/1/use_java_ides/sb-with-eclipse.htm#BABBFEBD
