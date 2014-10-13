@@ -39,6 +39,7 @@ targetCompatibility = 1.7</code></pre>
 6. Repositories
 7. Dependencies
 8. Other Methods
+9. Wrapper Generation
 * println
 * for loop
 
